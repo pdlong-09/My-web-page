@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="IBM Plex Mono, ui-monospace, monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#132c3a"/><stop offset="1" stop-color="#143d26"/></linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff6c9"/><stop offset=".55" stop-color="#ffd86b"/><stop offset="1" stop-color="#ffd86b" stop-opacity="0"/></radialGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="context-stroke"/></marker>
+  </defs>
+  <rect width="800" height="560" rx="18" fill="url(#bg)"/>
+  <text x="32" y="46" font-size="18" fill="#9fe8b9" letter-spacing="2">THE GREENHOUSE EFFECT · WHAT THE PLANET LOSES</text>
+  <circle cx="110" cy="130" r="80" fill="url(#sun)"/><circle cx="110" cy="130" r="30" fill="#ffe08a"/>
+  <!-- atmosphere band -->
+  <path d="M0 300 C200 250 600 250 800 300 L800 340 C600 290 200 290 0 340 Z" fill="#8fd0ff" opacity=".18"/>
+  <text x="560" y="250" font-size="14" fill="#a9d9ff">atmosphere · CO₂, CH₄, H₂O</text>
+  <!-- earth -->
+  <path d="M0 470 C220 430 580 430 800 470 L800 560 L0 560 Z" fill="#2f7d47"/>
+  <g fill="#3f9a57"><circle cx="160" cy="455" r="22"/><circle cx="196" cy="450" r="18"/><circle cx="640" cy="452" r="20"/><circle cx="676" cy="458" r="16"/></g>
+  <!-- incoming sunlight -->
+  <g stroke="#ffe08a" stroke-width="6" stroke-linecap="round" fill="none" marker-end="url(#ar)"><path d="M150 185 L272 440"/></g>
+  <text x="222" y="240" font-size="15" fill="#ffe08a">sunlight in</text>
+  <!-- heat out: some escapes, the rest is trapped -->
+  <g stroke="#ff9f6b" stroke-width="5" stroke-linecap="round" fill="none" marker-end="url(#ar)">
+    <path d="M380 440 L470 110"/>
+    <path d="M520 440 C560 360 600 330 640 310 C610 360 600 400 600 440"/>
+    <path d="M610 440 C650 360 690 330 730 312 C700 360 690 400 690 440"/>
+  </g>
+  <text x="482" y="122" font-size="15" fill="#ffb68e">some heat escapes</text>
+  <text x="508" y="505" font-size="15" fill="#ffd9c2">the rest is trapped</text>
+  <text x="508" y="527" font-size="15" fill="#ffd9c2">and sent back down</text>
+  <rect x="28" y="484" width="400" height="60" rx="12" fill="#0f2b1c" stroke="#3a7d57"/>
+  <text x="44" y="509" font-size="14" fill="#eafff0">fewer trees → more CO₂ stays up</text>
+  <text x="44" y="530" font-size="14" fill="#eafff0">→ more heat trapped around the planet</text>
+</svg>

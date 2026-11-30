@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="IBM Plex Mono, ui-monospace, monospace">
+  <defs>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff6c9"/><stop offset=".55" stop-color="#ffd86b"/><stop offset="1" stop-color="#ffd86b" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f5a3a"/><stop offset="1" stop-color="#143d26"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="context-stroke"/></marker>
+  </defs>
+  <rect width="800" height="560" rx="18" fill="url(#bg)"/>
+  <text x="32" y="46" font-size="18" fill="#9fe8b9" letter-spacing="2">PHOTOSYNTHESIS · WHAT ONE TREE DOES</text>
+  <!-- sun -->
+  <circle cx="120" cy="140" r="90" fill="url(#sun)"/><circle cx="120" cy="140" r="34" fill="#ffe08a"/>
+  <g stroke="#ffe08a" stroke-width="5" stroke-linecap="round" marker-end="url(#ar)" opacity=".9">
+    <path d="M175 175 L300 235"/><path d="M160 200 L265 290"/>
+  </g>
+  <text x="168" y="318" font-size="16" fill="#ffe08a">light energy</text>
+  <!-- tree -->
+  <path d="M392 520 C398 430 396 380 404 330 L424 330 C430 380 428 430 436 520 Z" fill="#6b4a30"/>
+  <g fill="#3f9a57"><circle cx="414" cy="250" r="92"/><circle cx="340" cy="285" r="62"/><circle cx="490" cy="285" r="64"/><circle cx="414" cy="190" r="66"/></g>
+  <g fill="#56b46c" opacity=".9"><circle cx="384" cy="222" r="34"/><circle cx="452" cy="262" r="30"/></g>
+  <!-- leaf chloroplast label -->
+  <text x="414" y="262" font-size="15" fill="#eafff0" text-anchor="middle">chloroplasts</text>
+  <text x="414" y="282" font-size="13" fill="#cdeed8" text-anchor="middle">in the leaves</text>
+  <!-- CO2 in -->
+  <g stroke="#cfe3ff" stroke-width="5" stroke-linecap="round" fill="none" marker-end="url(#ar)"><path d="M740 200 C660 200 610 215 552 236"/></g>
+  <text x="600" y="140" font-size="24" fill="#cfe3ff" font-weight="600">CO₂ in</text>
+  <text x="600" y="164" font-size="13" fill="#a9c7ef">from the air</text>
+  <!-- O2 out -->
+  <g stroke="#9ff0c0" stroke-width="5" stroke-linecap="round" fill="none" marker-end="url(#ar)"><path d="M540 330 C600 360 650 380 720 380"/></g>
+  <text x="604" y="420" font-size="24" fill="#9ff0c0" font-weight="600">O₂ out</text>
+  <text x="604" y="444" font-size="13" fill="#7fd6a3">the air we breathe</text>
+  <!-- water up -->
+  <g stroke="#7fc8ff" stroke-width="5" stroke-linecap="round" fill="none" marker-end="url(#ar)"><path d="M300 520 C320 470 360 420 396 380"/></g>
+  <text x="120" y="500" font-size="22" fill="#7fc8ff" font-weight="600">H₂O</text>
+  <text x="120" y="522" font-size="13" fill="#9dcff2">from the roots</text>
+  <!-- glucose -->
+  <rect x="452" y="452" width="324" height="70" rx="12" fill="#0f2f1d" stroke="#3a7d57"/>
+  <text x="614" y="482" font-size="16" fill="#eafff0" text-anchor="middle">6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂</text>
+  <text x="614" y="506" font-size="12" fill="#9fc8ad" text-anchor="middle">carbon stored as sugar, in wood and leaves</text>
+</svg>
